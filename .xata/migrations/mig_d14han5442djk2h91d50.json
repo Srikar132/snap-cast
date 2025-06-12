@@ -1,0 +1,17 @@
+{
+  "done": true,
+  "migration": {
+    "name": "mig_d14han5442djk2h91d50",
+    "operations": [
+      {
+        "sql": {
+          "up": "CREATE SCHEMA \"bb_00000000000000000000000000_000000\";"
+        }
+      }
+    ]
+  },
+  "migrationType": "pgroll",
+  "name": "mig_d14han5442djk2h91d50",
+  "schema": "public",
+  "startedAt": "2025-06-11T05:34:21.08765Z"
+}

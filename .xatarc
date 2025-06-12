@@ -1,0 +1,6 @@
+{
+  "databaseURL": "https://srikar-m-s-workspace-aiguvt.eu-central-1.xata.sh/db/sm_snapcast",
+  "codegen": {
+    "output": "src/xata.ts"
+  }
+}
